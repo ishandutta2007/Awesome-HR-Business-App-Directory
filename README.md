@@ -67,79 +67,79 @@ The global enterprise app marketplace, HRIS integration, and embedded iPaaS sect
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code self-hostable workflow automation engine featuring a 400+ app integration directory, community node registry, and embeddable iPaaS capabilities for SaaS products.
 
-- **[Grafana Plugin Catalog (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana Plugin Catalog (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   AGPL-3.0 open-source marketplace of data-source connectors and visualization panels across operational and business metrics.
 
-- **[Coolify (`coollabsio/coolify`)](https://github.com/coollabsio/coolify)** [![GitHub stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
+- **[Coolify (`coollabsio/coolify`)](https://github.com/coollabsio/coolify)** [![GitHub_Stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
   Apache-2.0 self-hostable PaaS featuring a one-click service directory of 200+ open-source business, database, and analytics apps.
 
-- **[Rocket.Chat Marketplace (`RocketChat/Rocket.Chat`)](https://github.com/RocketChat/Rocket.Chat)** [![GitHub stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers)  
+- **[Rocket.Chat Marketplace (`RocketChat/Rocket.Chat`)](https://github.com/RocketChat/Rocket.Chat)** [![GitHub_Stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers)  
   MIT-licensed open-source communications platform featuring a modular Apps-Engine framework and marketplace for installing HR, IT helpdesk, and CRM slash-command integrations.
 
-- **[Kong Gateway (`Kong/kong`)](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+- **[Kong Gateway (`Kong/kong`)](https://github.com/Kong/kong)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Apache-2.0 open-source API gateway and developer portal enabling enterprises to publish, monetize, rate-limit, and govern internal and partner business app APIs.
 
-- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Apache-2.0 open-source low-code platform for building internal HR portals, admin panels, and business app integrations with pre-built connectors.
 
-- **[Mattermost Marketplace (`mattermost/mattermost`)](https://github.com/mattermost/mattermost)** [![GitHub stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
+- **[Mattermost Marketplace (`mattermost/mattermost`)](https://github.com/mattermost/mattermost)** [![GitHub_Stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
   Extensible open-source plugin directory integrating Jira, GitHub, GitLab, Jenkins, and custom HR/IT bots into team channels.
 
-- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   BSL-1.1 open-source data platform and modular extension marketplace for building headless business apps, employee directories, and automated workflows.
 
-- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Apache-2.0 open-source Identity Provider delivering centralized application launchpads, OIDC/SAML SSO, and user federation across connected HR and business apps.
 
-- **[CasaOS (`IceWhaleTech/CasaOS`)](https://github.com/IceWhaleTech/CasaOS)** [![GitHub stars](https://img.shields.io/github/stars/IceWhaleTech/CasaOS?style=social&color=white)](https://github.com/IceWhaleTech/CasaOS/stargazers)  
+- **[CasaOS (`IceWhaleTech/CasaOS`)](https://github.com/IceWhaleTech/CasaOS)** [![GitHub_Stars](https://img.shields.io/github/stars/IceWhaleTech/CasaOS?style=social&color=white)](https://github.com/IceWhaleTech/CasaOS/stargazers)  
   Apache-2.0 open-source home and small-office cloud OS featuring a curated visual App Store for deploying self-hosted productivity, file storage, and business tools.
 
-- **[Backstage (`backstage/backstage`)](https://github.com/backstage/backstage)** [![GitHub stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
+- **[Backstage (`backstage/backstage`)](https://github.com/backstage/backstage)** [![GitHub_Stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
   CNCF incubating Apache-2.0 framework created by Spotify for building internal software directories, plugin ecosystems, and self-service application catalogs.
 
-- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   MIT-licensed open-source Identity Provider offering an application portal, OIDC/SAML SSO, and SCIM provisioning across connected HR and business tools.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   MIT-licensed open-source no-code automation platform offering an extensible TypeScript "Pieces" app directory and embeddable white-label integration marketplace for SaaS apps.
 
-- **[WordPress & WooCommerce (`WordPress/WordPress`)](https://github.com/WordPress/WordPress)** [![GitHub stars](https://img.shields.io/github/stars/WordPress/WordPress?style=social&color=white)](https://github.com/WordPress/WordPress/stargazers)  
+- **[WordPress & WooCommerce (`WordPress/WordPress`)](https://github.com/WordPress/WordPress)** [![GitHub_Stars](https://img.shields.io/github/stars/WordPress/WordPress?style=social&color=white)](https://github.com/WordPress/WordPress/stargazers)  
   GPL-2.0 world's largest open-source CMS and e-commerce plugin ecosystem hosting 60,000+ modular extensions for CRM, invoicing, booking, LMS, and business operations.
 
-- **[Apache APISIX (`apache/apisix`)](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
+- **[Apache APISIX (`apache/apisix`)](https://github.com/apache/apisix)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
   Apache-2.0 dynamic, real-time, high-performance API gateway with a rich plugin ecosystem for managing enterprise and partner app integrations.
 
-- **[CapRover (`caprover/caprover`)](https://github.com/caprover/caprover)** [![GitHub stars](https://img.shields.io/github/stars/caprover/caprover?style=social&color=white)](https://github.com/caprover/caprover/stargazers)  
+- **[CapRover (`caprover/caprover`)](https://github.com/caprover/caprover)** [![GitHub_Stars](https://img.shields.io/github/stars/caprover/caprover?style=social&color=white)](https://github.com/caprover/caprover/stargazers)  
   Apache-2.0 scalable PaaS with a community-maintained One-Click Apps directory for rapidly deploying open-source business software.
 
-- **[Nango (`NangoHQ/nango`)](https://github.com/NangoHQ/nango)** [![GitHub stars](https://img.shields.io/github/stars/NangoHQ/nango?style=social&color=white)](https://github.com/NangoHQ/nango/stargazers)  
+- **[Nango (`NangoHQ/nango`)](https://github.com/NangoHQ/nango)** [![GitHub_Stars](https://img.shields.io/github/stars/NangoHQ/nango?style=social&color=white)](https://github.com/NangoHQ/nango/stargazers)  
   Elastic-licensed open-source product integration platform enabling SaaS teams to launch an in-app integration directory with managed OAuth, token refreshes, and 250+ pre-built API connectors.
 
-- **[UmbrelOS (`getumbrel/umbrel`)](https://github.com/getumbrel/umbrel)** [![GitHub stars](https://img.shields.io/github/stars/getumbrel/umbrel?style=social&color=white)](https://github.com/getumbrel/umbrel/stargazers)  
+- **[UmbrelOS (`getumbrel/umbrel`)](https://github.com/getumbrel/umbrel)** [![GitHub_Stars](https://img.shields.io/github/stars/getumbrel/umbrel?style=social&color=white)](https://github.com/getumbrel/umbrel/stargazers)  
   PolyForm-Noncommercial / open-source self-hosted server OS and visual App Store offering one-click deployment and isolated container management for dozens of self-hosted apps.
 
-- **[Frappe Framework (`frappe/frappe`)](https://github.com/frappe/frappe)** [![GitHub stars](https://img.shields.io/github/stars/frappe/frappe?style=social&color=white)](https://github.com/frappe/frappe/stargazers)  
+- **[Frappe Framework (`frappe/frappe`)](https://github.com/frappe/frappe)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/frappe?style=social&color=white)](https://github.com/frappe/frappe/stargazers)  
   MIT-licensed full-stack metadata-driven framework powering a rich ecosystem of modular plug-and-play business apps (`ERPNext`, `Frappe HR`, `Frappe CRM`, `Frappe Helpdesk`).
 
-- **[Runtipi (`runtipi/runtipi`)](https://github.com/runtipi/runtipi)** [![GitHub stars](https://img.shields.io/github/stars/runtipi/runtipi?style=social&color=white)](https://github.com/runtipi/runtipi/stargazers)  
+- **[Runtipi (`runtipi/runtipi`)](https://github.com/runtipi/runtipi)** [![GitHub_Stars](https://img.shields.io/github/stars/runtipi/runtipi?style=social&color=white)](https://github.com/runtipi/runtipi/stargazers)  
   GPL-3.0 modern, self-hosted personal and business cloud app store enabling one-click Docker installation, reverse-proxy SSL routing, and lifecycle updates for 250+ open-source business apps.
 
-- **[Sandstorm (`sandstorm-io/sandstorm`)](https://github.com/sandstorm-io/sandstorm)** [![GitHub stars](https://img.shields.io/github/stars/sandstorm-io/sandstorm?style=social&color=white)](https://github.com/sandstorm-io/sandstorm/stargazers)  
+- **[Sandstorm (`sandstorm-io/sandstorm`)](https://github.com/sandstorm-io/sandstorm)** [![GitHub_Stars](https://img.shields.io/github/stars/sandstorm-io/sandstorm?style=social&color=white)](https://github.com/sandstorm-io/sandstorm/stargazers)  
   Apache-2.0 open-source self-hostable web productivity suite and App Market isolating every installed app instance inside fine-grained capability-based security sandboxes.
 
-- **[Cosmos Cloud (`azukaar/Cosmos-Server`)](https://github.com/azukaar/Cosmos-Server)** [![GitHub stars](https://img.shields.io/github/stars/azukaar/Cosmos-Server?style=social&color=white)](https://github.com/azukaar/Cosmos-Server/stargazers)  
+- **[Cosmos Cloud (`azukaar/Cosmos-Server`)](https://github.com/azukaar/Cosmos-Server)** [![GitHub_Stars](https://img.shields.io/github/stars/azukaar/Cosmos-Server?style=social&color=white)](https://github.com/azukaar/Cosmos-Server/stargazers)  
   AGPL-3.0 self-hosted cloud platform bundling a curated Docker App Store with built-in reverse proxy, SSO, and container security.
 
-- **[YunoHost (`YunoHost/yunohost`)](https://github.com/YunoHost/yunohost)** [![GitHub stars](https://img.shields.io/github/stars/YunoHost/yunohost?style=social&color=white)](https://github.com/YunoHost/yunohost/stargazers)  
+- **[YunoHost (`YunoHost/yunohost`)](https://github.com/YunoHost/yunohost)** [![GitHub_Stars](https://img.shields.io/github/stars/YunoHost/yunohost?style=social&color=white)](https://github.com/YunoHost/yunohost/stargazers)  
   GPL-3.0 open-source server operating system and application catalog automating installation, SSO/LDAP integration, backups, and SSL certificates for 500+ self-hosted web apps.
 
-- **[Panora (`panoratech/Panora`)](https://github.com/panoratech/Panora)** [![GitHub stars](https://img.shields.io/github/stars/panoratech/Panora?style=social&color=white)](https://github.com/panoratech/Panora/stargazers)  
+- **[Panora (`panoratech/Panora`)](https://github.com/panoratech/Panora)** [![GitHub_Stars](https://img.shields.io/github/stars/panoratech/Panora?style=social&color=white)](https://github.com/panoratech/Panora/stargazers)  
   MIT-licensed open-source Unified API platform providing a single normalized REST/GraphQL schema, embedded OAuth catalog, and webhook engine across HRIS, ATS, CRM, and Accounting apps.
 
-- **[Nextcloud App Store (`nextcloud/appstore`)](https://github.com/nextcloud/appstore)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/appstore?style=social&color=white)](https://github.com/nextcloud/appstore/stargazers)  
+- **[Nextcloud App Store (`nextcloud/appstore`)](https://github.com/nextcloud/appstore)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/appstore?style=social&color=white)](https://github.com/nextcloud/appstore/stargazers)  
   AGPL-3.0 open-source application directory and registry powering 400+ installable collaboration, HR, Forms, Collectives, Deck, and Talk extensions inside Nextcloud Hub.
 
 ## 📈 Star History
@@ -151,3 +151,12 @@ The global enterprise app marketplace, HRIS integration, and embedded iPaaS sect
 Thank you for exploring **Awesome-HR-Business-App-Directory**! 🙏  
 If you find this curated list helpful, please consider **starring ⭐, forking 🍴, and sharing 🔗** this repository with your network.  
 ☕ You can also support the maintainer by buying a coffee on the **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-HR-Business-App-Directory&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-HR-Business-App-Directory_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-HR-Business-App-Directory_growth.svg">
+  </picture>
+</a>
